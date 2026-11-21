@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Encuesta Rápida</h1>
+    <form action="#" method="POST">
+        <label for="nombre">Nombre:</label><br>
+        <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required><br>
+        <label for="correo">Correo electrónico:</label><br>
+        <input type="email" id="correo" name="correo" placeholder="correo@ejemplo.com" required><br>
+        <select id="lenguaje" name="lenguaje">
+            <option value="" disabled selected>Selecciona una opción</option>
+            <option value="html">HTML / CSS</option>
+            <option value="js">JavaScript</option>
+            <option value="python">Python</option>
+            <option value="java">Java</option>
+        </select><br>
+        <button type="submit">Enviar encuesta</button><br><br>
+    </form>
+
+    <h1>Mi Horario de Clases y Estudio</h1>
+
+    <table border="1">
+
+        <thead>
+
+            <tr>
+
+                <th>Hora</th>
+                <th>Lunes</th>
+                <th>Martes</th>
+                <th>Miércoles</th>
+
+            </tr>
+
+        </thead>
+        <tbody>
+
+            <tr>
+                <td>09:00 - 10:30</td>
+                <td>Fundamentos de HTML</td>
+                <td>Selectores CSS</td>
+                <td>Lógica de Programación</td>
+            </tr>
+
+            <tr>
+                <td>10:30 - 12:00</td>
+                <td>Práctica de Estructuras</td>
+                <td>Diseño Responsivo</td>
+                <td>Ejercicios de JavaScript</td>
+            </tr>
+            <tr>
+                <td>12:00 - 13:00</td>
+                <td>Revisión de Código</td>
+                <td>Tutoría y Dudas</td>
+                <td>Proyecto Integrador</td>
+            </tr>
+
+        </tbody>
+
+    </table>
+
+    <figure>
+        <img src="https://placehold.co/600x400/orange/white" alt="colores">
+        <figcaption>imagen color amarillo</figcaption>
+    </figure>
+
+    <h1>Preguntas Frecuentes</h1>
+
+
+    <details>
+        <summary>¿Qué es HTML y por qué es la base de la web?</summary>
+        <p>HTML (HyperText Markup Language) es el lenguaje de marcado estándar que se utiliza para estructurar y dar
+            significado a los contenidos de una página web, organizándolos en elementos como títulos, párrafos y tablas.
+        </p>
+    </details>
+    <details>
+        <summary>¿Cómo funciona la interactividad sin JavaScript?</summary>
+        <p>Los elementos <code>&lt;details&gt;</code> y <code>&lt;summary&gt;</code> gestionan de forma nativa por el
+            navegador los estados de apertura y cierre (colapsado o expandido), eliminando por completo la necesidad de
+            programar eventos o lógica con JS.</p>
+    </details>
+
+    <details open>
+        <summary>¿Se pueden agrupar para que solo uno esté abierto a la vez?</summary>
+        <p>¡Sí! Utilizando el atributo nativo <code>name</code> en varios elementos <code>&lt;details&gt;</code> con el
+            mismo valor (ej. <code>name="faq-group"</code>), el navegador creará un comportamiento de acordeón exclusivo
+            automáticamente.</p>
+    </details>
+
+    <h1>Ejemplo de Multimedia en HTML</h1>
+    <p>Aprende a integrar elementos audiovisuales y contenido externo de forma nativa en tus páginas web.</p>
+    <h2>1. Video Nativo</h2>
+    <p>La etiqueta <code>&lt;video&gt;</code> permite reproducir archivos de video directamente. El atributo
+        <code>controls</code> añade los botones de reproducción.</p>
+
+    <video controls poster="https://via.placeholder.com/700x350/2c3e50/ffffff?text=Video+Demonstrativo">
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+        Tu navegador no soporta la etiqueta de video.
+    </video>
+
+
+    <h2>2. Audio Nativo</h2>
+    <p>La etiqueta <code>&lt;audio&gt;</code> funciona exactamente igual, pero está optimizada para archivos de sonido.
+    </p>
+    <audio controls>
+        <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+        Tu navegador no soporta la etiqueta de audio.
+    </audio>
+
+
+    <h2>3. Contenido Externo (Iframe)</h2>
+    <p>La etiqueta <code>&lt;iframe&gt;</code> se utiliza para incrustar otra página web o mapas dentro de la tuya (como
+        un mapa de OpenStreetMap o videos de YouTube).</p>
+    <iframe
+        src="https://www.openstreetmap.org/export/embed.html?bbox=-99.1332%2C19.4326%2C-99.1332%2C19.4326&amp;layer=mapnik"
+        title="Mapa de ejemplo"></iframe>
+</body>
+
+</html>
