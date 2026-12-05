@@ -1,0 +1,35 @@
+* {
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+div {
+    background-color: rgb(3, 76, 105);
+    color:white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+nav{
+    background-color: rgb(15, 89, 118);
+    color:white;
+    width: 100%;
+    justify-content: center;
+}
+
+div main{
+    background-color: rgb(194, 225, 238);
+   }
+
+div section{
+   color: black;
+   justify-content:left;
+}
+
+div aside{
+    color: black;
+   justify-content:right;
+}
+
